@@ -3,33 +3,35 @@
 # Edit file ini saja untuk menyesuaikan template
 # ============================================================
 
-kode-mk: "EF234702"
+kode-mk: "QQXXXXXX"
 
 judul:
-  id: "PENGEMBANGAN ANTARMUKA DAN PENGALAMAN PENGGUNA DALAM PERSIAPAN KARIR DIGITAL MELALUI APLIKASI “Aicareer” DENGAN PENDEKATAN DESIGN THINKING"
-  en: "DEVELOPMENT OF INTERFACE AND USER EXPERIENCE IN DIGITAL CAREER PREPARATION THROUGH THE \"Aicareer\" APPLICATION USING THE DESIGN THINKING APPROACH"
+  id: "PERANCANGAN UMPAN BALIK MULTIMODAL DALAM PEMBELAJARAN PELAFALAN FONEM BAHASA INDONESIA BAGI ANAK TUNARUNGU MELALUI PENDEKATAN PARTICIPATORY DESIGN"
+  en: "DESIGNING MULTIMODAL FEEDBACK FOR INDONESIAN PHONEME PRONUNCIATION LEARNING AMONG DEAF CHILDREN THROUGH A PARTICIPATORY DESIGN APPROACH"
 
 mahasiswa:
-  nama: "Nama Lengkap Anda"
-  nrp: "5025XXXXXXX"
+  nama: "Karla Vania Widjanarko"
+  nrp: "5025231123"
 
 pembimbing:
-  nama: "Dosen Pembimbing Satu, S.Kom., M.Sc."
-  nip: "0001234567899"
+  nama: "Siska Arifiani, S.Kom., M.Kom."
+  nip: "1990202012034"
 
-ko-pembimbing:
-  - nama: "Ir. Dosen Pembimbing Dua, M.Eng., Ph.D."
-    nip: "00000013456"
+ko-pembimbing: []
 
 penguji:
-  - nama: "<Nama dan gelar penguji>"
+  - nama: "Nama dan gelar ko-pembimbing/penguji"
+    label:
+      id: "Ko-pembimbing"
+      en: "Co-advisor"
+  - nama: "Nama dan gelar penguji"
     label:
       id: "Penguji"
-      en: "Examiner 1"
-  - nama: "<Nama dan gelar penguji>"
+      en: "Examiner"
+  - nama: "Nama dan gelar penguji"
     label:
       id: "Penguji"
-      en: "Examiner 2"
+      en: "Examiner"
 
 institusi:
   prodi:
@@ -46,6 +48,6 @@ institusi:
 
 tahun: "2026"
 bulan:
-  id: "Juli"
-  en: "July"
+  id: "Bulan"
+  en: "Month"
 tanggal: "22"

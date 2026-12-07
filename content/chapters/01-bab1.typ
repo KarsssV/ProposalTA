@@ -6,50 +6,79 @@
 
 == Latar Belakang
 
-Indonesia memiliki infrastruktur pendidikan tinggi yang sangat masif sebagai modal dalam pembangunan sumber daya manusia. Sebagaimana ditegaskan oleh @abdillah2024peran, pendidikan tinggi tidak hanya memegang peran penting untuk mencerdaskan kehidupan bangsa, tetapi juga meningkatkan daya saing negara di kancah global. Berdasarkan laporan Pangkalan Data Pendidikan Tinggi (PDDikti) Kementerian Pendidikan Tinggi, Sains, dan Teknologi tahun 2024, tercatat bahwa terdapat 4.416 perguruan tinggi di Indonesia yang didominasi oleh 2.069 sekolah tinggi. Pertumbuhan institusi ini berkorelasi lurus dengan peningkatan jumlah mahasiswa, yaitu sebesar 67,2% dalam satu dekade terakhir @solehuddin2023pendidikan. Idealnya, peningkatan produktivitas perguruan tinggi dalam mencetak lulusan seharusnya berbanding lurus dengan ketersediaan talenta terampil yang mampu menjawab kebutuhan industri yang terus berkembang.
+Komunikasi merupakan kebutuhan fundamental manusia yang memungkinkan individu untuk berinteraksi, memperoleh informasi, belajar, dan berpartisipasi dalam kehidupan sosial. Bagi anak tunarungu, perkembangan kemampuan berbahasa dan berkomunikasi dapat menghadapi tantangan akibat keterbatasan akses terhadap informasi auditori. Kondisi tersebut dapat memengaruhi proses pemerolehan bahasa, termasuk kemampuan memahami dan memproduksi bahasa oral. Penelitian longitudinal terhadap 367 anak tunarungu atau dengan gangguan pendengaran menunjukkan bahwa intervensi pendengaran dini berkaitan dengan perkembangan memori verbal jangka pendek, persepsi bicara, kemampuan bahasa, dan kualitas hidup pada usia sekolah @ching2025early. Temuan tersebut menunjukkan pentingnya dukungan terhadap perkembangan bahasa dan komunikasi sejak dini, dengan mempertimbangkan kebutuhan serta karakteristik masing-masing anak.
 
-Lorem Ipsum Dolor Sit Amet.
+Salah satu tantangan dalam pembelajaran bahasa oral bagi anak tunarungu adalah keterbatasan akses terhadap umpan balik auditori yang dapat digunakan untuk mengenali dan mengevaluasi hasil pelafalan mereka sendiri. Pembelajaran pelafalan membutuhkan informasi mengenai karakteristik bunyi yang dihasilkan agar pengguna dapat memahami perbedaan antara pelafalan yang ditargetkan dan hasil produksinya. Intervensi konvensional, seperti terapi wicara oleh tenaga profesional, memiliki peran penting dalam mendukung perkembangan kemampuan komunikasi. Namun, pendekatan tersebut membutuhkan ketersediaan tenaga profesional, waktu, dan pendampingan yang berkelanjutan. Sharon et al. menjelaskan bahwa keterbatasan sumber daya dan akses terhadap layanan profesional menjadi salah satu alasan perlunya pengembangan teknologi yang dapat memberikan dukungan latihan secara lebih fleksibel @sharon2025touch. Oleh karena itu, teknologi asistif dengan penyajian informasi melalui modalitas selain auditori menjadi salah satu alternatif yang dapat dieksplorasi dalam pembelajaran pelafalan.
+
+Salah satu pendekatan yang dapat digunakan adalah umpan balik multimodal, yaitu penyampaian informasi melalui lebih dari satu modalitas sensorik. Dalam konteks pembelajaran pelafalan, modalitas visual dapat menyajikan gerakan mulut, ilustrasi posisi artikulasi, animasi, dan informasi tekstual. Modalitas taktil dapat memberikan informasi melalui sensasi sentuhan atau getaran, sedangkan modalitas auditori dapat menyajikan contoh suara pelafalan bagi anak yang masih memiliki sisa pendengaran. Ketiga modalitas tersebut memiliki karakteristik penyampaian informasi yang berbeda sehingga pemilihannya perlu mempertimbangkan kebutuhan dan kemampuan sensorik pengguna.
+
+Potensi penggunaan modalitas visual dalam persepsi bicara ditunjukkan oleh penelitian Aller @aller2022differential. Melalui pengukuran aktivitas otak menggunakan magnetoensefalografi (MEG), penelitian tersebut menemukan adanya interaksi antara pemrosesan sinyal visual berupa gerakan bibir dan sinyal auditori selama persepsi bicara audiovisual. Gerakan bibir dapat memberikan informasi tambahan yang mendukung pemrosesan sinyal bicara, khususnya ketika kualitas informasi auditori mengalami penurunan. Meskipun penelitian tersebut dilakukan pada partisipan dengan pendengaran normal, temuannya memberikan dasar mengenai pentingnya informasi visual dalam pemrosesan bicara.
+
+Selain visual, modalitas taktil juga memiliki potensi sebagai media penyampaian informasi alternatif. Wersényi mengembangkan sistem umpan balik taktil multikanal dan menemukan bahwa akurasi persepsi pengguna dipengaruhi oleh jumlah kanal, posisi aktuator pada tubuh, serta karakteristik temporal dan amplitudo getaran @wersenyi2022perception. Penelitian tersebut menunjukkan bahwa penggunaan dua hingga empat kanal secara bersamaan dapat menghasilkan akurasi persepsi yang tinggi, dengan sensitivitas terbaik pada area pergelangan tangan. Sementara itu, Sharon et al. mengembangkan sistem umpan balik haptik untuk latihan pelafalan yang memetakan fonem ke lokasi getaran tertentu. Penelitian tersebut menunjukkan potensi penggunaan informasi taktil untuk mendukung pengenalan dan latihan pelafalan @sharon2025touch. Namun, penerapan pendekatan tersebut masih perlu mempertimbangkan karakteristik pengguna dan konteks pembelajaran yang dituju.
+
+Integrasi beberapa modalitas sensorik juga perlu memperhatikan karakteristik tugas dan pengguna. Proulx, melalui tinjauan literatur mengenai umpan balik somestetik, visual, dan auditori dalam teknologi neurorehabilitasi, menjelaskan bahwa kombinasi modalitas sensorik dapat saling melengkapi dalam mendukung proses pembelajaran dan pelaksanaan aktivitas @proulx2022somesthetic. Meskipun demikian, manfaat umpan balik multimodal tidak selalu sama untuk setiap individu. Parameter penyampaian umpan balik, kompleksitas aktivitas, dan kondisi sensorik pengguna perlu dipertimbangkan dalam proses perancangan. Dengan demikian, penggunaan kombinasi umpan balik visual, taktil, dan auditori dalam pembelajaran pelafalan anak tunarungu perlu dieksplorasi berdasarkan kebutuhan dan preferensi pengguna, bukan diasumsikan memiliki efektivitas yang sama untuk seluruh anak.
+
+Di sisi pengembangan teknologi, ketersediaan teknologi asistif bagi penyandang tuli telah berkembang dalam berbagai bentuk, mulai dari teknologi penerjemahan bahasa isyarat, pengenalan gerakan, hingga media komunikasi digital. Namun, Rodríguez-Correa, melalui tinjauan sistematis mengenai teknologi asistif untuk komunikasi penyandang tuli, menunjukkan bahwa pengembangan teknologi masih memiliki tantangan dalam aspek penerapan dan kesiapan teknologi @rodriguez2023benefits. Daramola juga menemukan bahwa peserta didik tunarungu memiliki sikap positif terhadap penggunaan teknologi asistif dalam lingkungan pendidikan @daramola2022usability. Meskipun demikian, ketersediaan teknologi saja belum menjamin keberhasilan penggunaannya karena kesesuaian perangkat dengan kebutuhan dan kemampuan pengguna tetap menjadi faktor penting. Hal tersebut menunjukkan perlunya perancangan teknologi asistif yang tidak hanya memperhatikan fungsi, tetapi juga aksesibilitas dan pengalaman pengguna.
+
+Dalam pengembangan aplikasi pembelajaran bagi anak tunarungu, karakteristik interaksi dan keterlibatan pendamping juga perlu diperhatikan. Santos merumuskan panduan pengembangan perangkat pembelajaran bahasa isyarat bagi anak tunarungu yang menekankan penggunaan aktivitas bermain, konteks kehidupan sehari-hari, narasi, serta keterlibatan orang tua dalam proses pembelajaran @santos2026guidelines. Meskipun penelitian tersebut berfokus pada pemerolehan bahasa isyarat, prinsip desain yang dihasilkan dapat menjadi referensi dalam mempertimbangkan karakteristik interaksi aplikasi pembelajaran bagi anak tunarungu. Selain itu, Sander menunjukkan bahwa pengasuh anak tunarungu yang mempelajari bahasa isyarat menyesuaikan interaksi dan penggunaan isyarat visual maupun taktil berdasarkan perhatian visual anak @sander2025caregivers. Temuan tersebut memperlihatkan pentingnya keterlibatan pendamping dan penyesuaian interaksi terhadap respons anak dalam aktivitas pembelajaran.
+
+Kebutuhan untuk melibatkan pengguna secara langsung juga menjadi pertimbangan dalam pemilihan pendekatan perancangan. Penelitian Hodson mengenai penerapan Participatory Design pada kelompok rentan menunjukkan bahwa keterlibatan pengguna dapat berbeda pada setiap tahapan perancangan @hodson2023whom. Pengguna terkadang baru dilibatkan ketika permasalahan dan arah solusi telah ditentukan oleh peneliti atau institusi. Kondisi tersebut dapat membatasi kontribusi pengguna terhadap keputusan desain. Oleh karena itu, Participatory Design menekankan keterlibatan pengguna sebagai mitra dalam proses perancangan, dengan menyesuaikan metode partisipasi terhadap kemampuan, kebutuhan, dan konteks pengguna. Dalam penelitian yang melibatkan anak tunarungu, keterlibatan tersebut dapat difasilitasi melalui media visual, pilihan gambar, sketsa, dan bentuk komunikasi nonverbal lainnya, serta didukung oleh guru dan orang tua sebagai pendamping.
+
+Penelitian ini juga merupakan pengembangan lanjutan dari penelitian Amana yang menghasilkan aplikasi Voca, yaitu aplikasi pembelajaran bahasa oral multimodal bagi anak tunarungu usia sekolah dasar di SLB Karya Mulia Surabaya @amana2025pengembangan. Penelitian sebelumnya menerapkan pendekatan Design Thinking dan berfokus pada perancangan UI/UX dengan mengembangkan antarmuka yang menggabungkan modalitas visual, auditori, kinestetik, serta interaksi berbasis kamera. Evaluasi terhadap prototipe menunjukkan peningkatan usability pada iterasi berikutnya berdasarkan hasil pengujian terhadap anak, orang tua, dan guru. Namun, penelitian tersebut masih terbatas pada tahap perancangan UI/UX dan belum menghasilkan aplikasi yang diimplementasikan secara utuh. Oleh karena itu, pengembangan lebih lanjut diperlukan untuk merealisasikan rancangan Voca menjadi aplikasi yang dapat digunakan, sekaligus mengeksplorasi penyajian umpan balik pelafalan yang dapat disesuaikan dengan kebutuhan anak, termasuk perbedaan kondisi pendengaran dan karakteristik fonem yang dipelajari. Selain itu, pengembangan sistem juga perlu memperhatikan kebutuhan guru dan orang tua sebagai pendamping melalui fitur yang mendukung pemantauan aktivitas pembelajaran, pengelolaan kelas, dan pertukaran informasi perkembangan anak.
+
+Berdasarkan kebutuhan tersebut, penelitian ini berfokus pada pengembangan dan evaluasi aplikasi pembelajaran pelafalan fonem Bahasa Indonesia menggunakan pendekatan Participatory Design. Penelitian membatasi objek pembelajaran pada 12 fonem yang terdiri atas seluruh fonem vokal (/a/, /i/, /u/, /e/, /ə/, /o/) serta fonem konsonan terpilih (/s/, /p/, /b/, /t/, /k/, /m/). Fonem vokal digunakan sebagai pembanding karena relatif lebih mudah diproduksi, sedangkan fonem konsonan dipilih berdasarkan frekuensi kemunculannya dalam kosakata anak dan relevansinya sebagai target terapi wicara. Tiga variasi umpan balik dirancang untuk dieksplorasi, yaitu visual, visual-taktil, dan visual-auditori, dengan mempertimbangkan kondisi pendengaran serta karakteristik fonem yang dipelajari anak. Selain aplikasi latihan untuk anak, penelitian ini juga mencakup pengembangan aplikasi pendamping dan dashboard guru yang menyediakan fitur pemantauan perkembangan latihan, manajemen kelas, serta komunikasi antara guru dan orang tua. Keterlibatan anak, guru, dan orang tua dilakukan sejak proses perancangan alternatif antarmuka hingga evaluasi aplikasi yang telah dikembangkan secara terintegrasi.
+
+Dengan demikian, penelitian ini diharapkan dapat menghasilkan rancangan antarmuka yang sesuai dengan kebutuhan pengguna serta memberikan gambaran mengenai preferensi dan pengalaman pengguna terhadap variasi umpan balik multimodal dalam pembelajaran pelafalan fonem. Hasil penelitian juga diharapkan dapat memberikan rekomendasi desain bagi pengembangan teknologi asistif yang mendukung pembelajaran bahasa oral anak tunarungu, sekaligus memperhatikan kebutuhan guru dan orang tua dalam mendampingi proses pembelajaran.
 
 == Rumusan Masalah
 
-Dalam pengembangan antarmuka dan pengalaman pengguna pada aplikasi Aicareer untuk mendukung persiapan karir digital, terdapat berbagai tantangan yang perlu diatasi, khususnya dalam menciptakan interaksi yang intuitif serta pengalaman penggunaan yang efektif dalam membantu pengguna mempersiapkan diri menghadapi proses seleksi industri. Berdasarkan latar belakang tersebut, rumusan masalah dalam penelitian ini dirumuskan sebagai berikut:
+Berdasarkan latar belakang yang telah diuraikan, rumusan masalah dalam penelitian ini adalah sebagai berikut:
 
-+ Bagaimana proses pemahaman konteks permasalahan terkait kebutuhan, tantangan, dan hambatan yang dialami talenta digital dalam persiapan karir?
-+ Bagaimana pendefinisian masalah utama berdasarkan data kebutuhan pengguna untuk menentukan fokus pengembangan aplikasi Aicareer?
-+ Lorem Ipsum Dolor Sit Amet.
-
++ Bagaimana kebutuhan dan preferensi anak tunarungu, guru, dan orang tua terhadap rancangan antarmuka serta umpan balik multimodal dalam pembelajaran pelafalan fonem Bahasa Indonesia melalui pendekatan Participatory Design?
++ Bagaimana merancang antarmuka pembelajaran pelafalan fonem dengan tiga variasi umpan balik, yaitu visual, visual-taktil, dan visual-auditori, serta fitur pendukung berupa dashboard guru, manajemen kelas, dan sistem komunikasi orang tua-guru?
++ Bagaimana pengalaman pengguna dan tingkat usability aplikasi berdasarkan respons anak tunarungu serta hasil evaluasi dari guru dan orang tua?
++ Bagaimana rekomendasi rancangan antarmuka dan penyajian umpan balik multimodal yang sesuai dengan karakteristik dan kebutuhan anak tunarungu berdasarkan hasil evaluasi pengguna?
 
 == Batasan Masalah
 
-Penelitian ini memiliki beberapa batasan untuk menjaga fokus pembahasan pada pengembangan antarmuka dan pengalaman pengguna dalam mendukung persiapan karir digital melalui aplikasi Aicareer. Batasan tersebut ditetapkan agar penelitian tetap terarah serta menyesuaikan dengan keterbatasan sumber daya yang tersedia. Adapun batasan masalah dalam penelitian ini adalah sebagai berikut:
+Penelitian ini memiliki sejumlah batasan yang ditetapkan agar penelitian tetap fokus, terarah, dan sesuai dengan ruang lingkup pengembangan. Batasan-batasan tersebut adalah sebagai berikut:
 
-+ Penelitian ini berfokus pada perancangan antarmuka dan pengalaman pengguna dalam mendukung persiapan karir digital.
-+ Sistem Aicareer merupakan hasil pengembangan berkelanjutan yang dimulai sejak kompetisi GEMASTIK XVIII dan dilanjutkan melalui program pendanaan ITS Youth Technopreneur (IYT), sebelum disusun sebagai bagian dari Proposal Tugas Akhir ini.
-+ Lorem Ipsum Dolor Sit Amet.
++ Penelitian difokuskan pada anak tunarungu usia sekolah dasar (7–13 tahun) di SLB Karya Mulia Surabaya, serta guru dan orang tua yang berperan sebagai pendamping pembelajaran.
++ Materi latihan pelafalan dibatasi pada 12 fonem, yang terdiri atas seluruh fonem vokal (/a/, /i/, /u/, /e/, /ə/, /o/) dan enam fonem konsonan terpilih (/s/, /p/, /b/, /t/, /k/, /m/). Fonem vokal digunakan sebagai pembanding karena relatif lebih mudah diproduksi, sedangkan fonem konsonan dipilih berdasarkan frekuensi kemunculannya dalam kosakata anak dan relevansinya sebagai target terapi wicara.
++ Variasi umpan balik multimodal yang dirancang dibatasi pada tiga jenis, yaitu visual, visual-taktil, dan visual-auditori. Pemilihan dan penyajian umpan balik mempertimbangkan kondisi pendengaran anak, termasuk anak dengan tuli total maupun anak yang masih memiliki sisa pendengaran.
++ Pengembangan antarmuka mencakup aplikasi mobile untuk anak dan orang tua serta dashboard guru berbasis web. Fitur yang dikembangkan meliputi latihan pelafalan fonem, pemantauan perkembangan latihan, manajemen kelas, dan komunikasi antara guru dan orang tua.
++ Proses perancangan antarmuka dilakukan melalui prototipe interaktif menggunakan Figma, kemudian dilanjutkan dengan implementasi frontend aplikasi mobile menggunakan Flutter dan dashboard guru menggunakan Next.js.
++ Pengembangan backend dan model AI untuk pengenalan fonem dilakukan oleh rekan peneliti dalam proyek kolaboratif. Penelitian ini mencakup integrasi frontend dengan backend dan model AI, tetapi tidak mencakup pengembangan maupun evaluasi akurasi model AI.
++ Evaluasi pada anak dilakukan melalui observasi afektif dan skala emotikon yang diadaptasi dari instrumen SUS. Evaluasi pada guru dan orang tua dilakukan melalui usability testing berbasis skenario tugas, SEQ, SUS standar, dan wawancara reflektif.
++ Penelitian tidak mengukur peningkatan kemampuan pelafalan atau akurasi produksi fonem anak secara objektif melalui pengujian linguistik maupun pengukuran akurasi speech recognition. Evaluasi difokuskan pada respons, preferensi, pengalaman pengguna, dan usability antarmuka.
++ Jumlah partisipan penelitian bersifat terbatas dan disesuaikan dengan kondisi serta ketersediaan pengguna di SLB Karya Mulia Surabaya. Oleh karena itu, hasil penelitian bersifat eksploratif dan tidak dimaksudkan untuk digeneralisasikan ke seluruh populasi anak tunarungu.
 
 == Tujuan
 
-Penelitian ini bertujuan untuk mengembangkan antarmuka dan pengalaman pengguna pada aplikasi Aicareer guna mendukung persiapan karir digital. Adapun tujuan spesifik dari penelitian ini adalah sebagai berikut:
+Tujuan dari penelitian ini adalah sebagai berikut:
 
-+ Memahami konteks permasalahan terkait kebutuhan, tantangan, dan hambatan yang dialami talenta digital dalam persiapan karir.
-+ Mendefinisikan masalah utama berdasarkan data kebutuhan pengguna untuk menentukan fokus pengembangan aplikasi Aicareer.
-+ Lorem Ipsum Dolor Sit Amet.
++ Mengidentifikasi kebutuhan dan preferensi anak tunarungu, guru, dan orang tua terhadap rancangan antarmuka serta umpan balik multimodal dalam pembelajaran pelafalan fonem melalui pendekatan Participatory Design.
++ Merancang dan mengembangkan antarmuka pembelajaran pelafalan fonem dengan variasi umpan balik visual, visual-taktil, dan visual-auditori, serta fitur pendukung berupa dashboard guru, manajemen kelas, dan sistem komunikasi orang tua-guru.
++ Mengevaluasi pengalaman pengguna dan tingkat usability aplikasi berdasarkan respons anak tunarungu serta hasil evaluasi dari guru dan orang tua.
++ Menghasilkan rekomendasi desain antarmuka dan penyajian umpan balik multimodal yang sesuai dengan karakteristik serta kebutuhan anak tunarungu berdasarkan hasil evaluasi pengguna.
 
 == Manfaat
 
-Penelitian ini diharapkan dapat memberikan berbagai manfaat, baik secara teoritis maupun praktis, dalam pengembangan antarmuka dan pengalaman pengguna aplikasi Aicareer. Adapun manfaat penelitian ini adalah sebagai berikut:
+Manfaat Teoritis:
 
-=== Manfaat Teoritis
++ Memberikan kontribusi terhadap kajian perancangan antarmuka dan pengalaman pengguna pada teknologi asistif, khususnya dalam penerapan umpan balik multimodal untuk pembelajaran pelafalan fonem bagi anak tunarungu.
++ Memperkaya pemahaman mengenai penerapan pendekatan Participatory Design dalam perancangan teknologi pembelajaran yang melibatkan anak tunarungu, guru, dan orang tua sebagai mitra perancang.
++ Menjadi referensi bagi penelitian selanjutnya mengenai perancangan interaksi multimodal dan evaluasi usability pada aplikasi pembelajaran bagi anak dengan kebutuhan komunikasi yang beragam.
 
-+ Menjadi referensi akademis mengenai penerapan metode _Design Thinking_ dalam pengembangan platform persiapan karir digital.
-+ Lorem Ipsum Dolor Sit Amet.
+Manfaat Praktis:
 
-=== Manfaat Praktis
++ Menghasilkan rancangan antarmuka pembelajaran pelafalan fonem yang mempertimbangkan kebutuhan dan karakteristik sensorik anak tunarungu.
++ Memberikan rekomendasi desain mengenai penyajian umpan balik visual, taktil, dan auditori berdasarkan preferensi serta respons pengguna.
++ Menyediakan fitur pendukung bagi guru untuk memantau perkembangan latihan anak dan mengelola kelas melalui dashboard.
++ Mendukung komunikasi dan pertukaran informasi antara guru dan orang tua dalam mendampingi proses pembelajaran anak.
 
-+ Menambah literatur terkait perancangan antarmuka dan pengalaman pengguna yang efektif bagi segmen talenta digital dan _fresh graduate_.
-+ Lorem Ipsum Dolor Sit Amet.
+Manfaat Sosial:
 
-=== Manfaat Sosial
-
-+ Berkontribusi dalam upaya menurunkan tingkat pengangguran terbuka melalui peningkatan kesiapan karir talenta digital.
-+ Lorem Ipsum Dolor Sit Amet.
++ Mendukung pengembangan teknologi asistif yang lebih inklusif dan memperhatikan kebutuhan komunikasi anak tunarungu.
++ Mendorong keterlibatan aktif anak tunarungu, guru, dan orang tua dalam proses perancangan teknologi yang digunakan untuk mendukung kegiatan pembelajaran.
++ Mendukung terciptanya lingkungan pembelajaran yang melibatkan kolaborasi antara anak, guru, dan orang tua melalui pemanfaatan teknologi digital.
